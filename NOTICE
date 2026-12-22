@@ -1,0 +1,15 @@
+ael-rune
+
+Derived from ael-kit, a React library, and through it from the AEL Workbench UI
+(https://github.com/0xff-ai/ael, directory ui/), Apache-2.0, at commit
+4601933ebd962638d8a6786d136166516876c675.
+
+Changes: the design was written anew in Rust for Rune's native UI. The colours, the type roles and the
+behaviour of the components follow the originals. It holds the core components only.
+
+Icons: Phosphor Icons, Copyright (c) 2023 Phosphor Icons, under the MIT License, in icon/LICENSE.
+
+Fonts, under the SIL Open Font License 1.1:
+Inter, Copyright 2016 The Inter Project Authors, in fonts/Inter-OFL.txt.
+Geist Sans, Geist Mono and Geist Serif, Copyright 2026 The Geist Project Authors, in
+fonts/Geist-OFL.txt.

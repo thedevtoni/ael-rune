@@ -1,0 +1,11 @@
+[package]
+name = "ael-rune"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+publish = false
+repository = "https://github.com/thedevtoni/ael-rune"
+description = "The AEL component library's core, for Rune windows."
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "1ece1605f53143834589c5fe3f593c9030640f53" }
